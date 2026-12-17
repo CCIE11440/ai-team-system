@@ -6,9 +6,11 @@ A method and toolkit for letting "one person command a whole team of AIs."
 
 ## Beginners, start here: just copy one sentence
 
-No installing, no downloading. Just copy the sentence below — the whole sentence — and paste it to your AI:
+No installing, no downloading. Just copy the sentence below — the whole sentence — and paste it to your AI (tap the copy button at the top right of the box to copy it all at once):
 
+```
 Please read this GitHub repo: https://github.com/CCIE11440/ai-team-system and follow its guide to build my own cross-AI team system. Read it first, confirm your understanding with me, then build step by step and report back after each step.
+```
 
 That's it. Your AI does the rest: it reads the guide itself and does the work. You only answer its questions and review each step's result.
 
