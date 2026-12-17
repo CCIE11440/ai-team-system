@@ -4,6 +4,22 @@
 
 A method and toolkit for letting "one person command a whole team of AIs."
 
+## First, the most important thing: you don't need to install anything
+
+This package is not an app or a program. It is a guide written so that people can understand it and an AI can follow it. "Installing" means your AI builds the system by following the guide — the AI does the work, not you.
+
+You only need to do 4 things (all of them on your phone):
+
+1. Open this repo. You'll see a bunch of files — just ignore them, and don't download anything
+2. Copy the repo link
+3. Open your Muse (or any AI assistant), paste the link, and paste this line:
+
+Please read this repo and follow its steps to build my own cross-AI team system. Read it first, confirm your understanding with me, then build step by step and report back after each step.
+
+4. It will ask which AIs you subscribe to. Just answer honestly — it does the rest, and you only review the results
+
+You never need to touch the GitHub interface, download files, or type any commands. If you don't have Muse, see the manual path below and follow the steps yourself.
+
 ## First, a Story
 
 My AIs can talk to each other now.
