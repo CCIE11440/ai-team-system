@@ -147,6 +147,7 @@
 | `system-guide.md` | 系統完整文件：學習歷程（踩過的坑）、Clone 八步驟與模板、範例實作 | 人先看，你的 AI 也要讀 |
 | `dashboard/README.md` | 儀表板部署包總覽：前置條件、部署三步驟、驗收清單 | 人和 AI 都看 |
 | `dashboard/dashboard-spec.md` | 儀表板完整規格：版面、欄位、顏色門檻、徽章邏輯、排序、查核行為 | 給 AI 建置用 |
+| `dashboard/member-figures.md` | 成員小人圖完整生圖規格：日式微型黏土場景的共通 style descriptor＋七位成員逐張 Scene prompt，產出跟原版一模一樣的可愛小人圖 | 給 AI 生圖用 |
 | `dashboard/quota-format.md` | 額度筆記四行格式模板與解析規則（儀表板的唯一資料來源格式） | 給 AI 用 |
 | `dashboard/build-prompt.md` | 可整段複製貼給你的 AI 的儀表板建置任務書，含驗收標準 | 給 AI 用 |
 | `dashboard/sample-data.json` | 儀表板範例資料（全部是 DEMO 示範值） | 給 AI 對照欄位用 |
@@ -156,7 +157,7 @@
 | `system-guide.en.md` | `system-guide.md` 的英文版 | 人先看，你的 AI 也要讀 |
 | `dashboard/README.en.md` | `dashboard/README.md` 的英文版 | 人和 AI 都看 |
 
-註：`dashboard/` 的規格文件（`dashboard-spec.md`、`quota-format.md`、`build-prompt.md`、`sample-data.json`）以中文版為準，不另出英文版；這些檔案本來就是寫給 AI 建置用的，AI 可直接讀取中文版。
+註：`dashboard/` 的規格文件（`dashboard-spec.md`、`member-figures.md`、`quota-format.md`、`build-prompt.md`、`sample-data.json`）以中文版為準，不另出英文版；這些檔案本來就是寫給 AI 建置用的，AI 可直接讀取中文版。
 
 ---
 

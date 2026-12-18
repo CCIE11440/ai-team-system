@@ -214,25 +214,14 @@ dual-b 不套用 2.1。總覽列在主段之下固定只放**兩條子 bar，順
 
 ## 9. 成員圖風格（Image Style Descriptor）
 
-七位成員的角色圖必須共用同一組 style descriptor，只換角色本體與背景色，確保整面儀表板視覺一致。生圖時直接使用下列原文，不要改寫成形容詞：
+七位成員的圖是「**日式微型黏土場景（diorama）**」：每位成員一間小小的工作室房間，黏土小人在裡面做他的招牌工作，房間染上該成員的主色盤。**完整生圖規格（共通 style descriptor＋七位成員逐張 Scene prompt＋驗收方式）見隨附的 `member-figures.md`，以該文件為準。**
 
-**Style prompt（原文照用）：**
+重點摘要（細節以 member-figures.md 為準）：
 
-```text
-3D clay render, claymation style, soft matte texture, rounded chibi proportions, pastel color palette, soft studio lighting, gentle soft shadows, clean solid-color background, centered composition, Pixar-like character design, high detail, smooth surfaces
-```
-
-**Negative prompt（原文照用）：**
-
-```text
-no photorealistic, no flat vector, no harsh shadows, no cluttered background, no text
-```
-
-規則：
-
-• 全體成員共用同一組 style prompt 與 negative prompt；每張圖只改兩件事——角色本體（造型、配件、代表物）與背景色（建議與該成員品牌色同色系的粉彩版）。
-• 構圖一律置中、純色背景、無文字（圖上不得出現任何字，名稱由 UI 文字呈現）。
-• 七張產出後**並排自查**：光影方向與強度、材質質感（同為 soft matte）、角色比例（同為 rounded chibi）三項必須一致；任一張不一致就重出那一張，不將就上架。
+• 共通 Base style prompt 與 Negative prompt 七張共用、原文照用；每位成員再加一段自己的 Scene prompt（房間主題、主色盤、小人外觀與動作、招牌物件、窗外景色、貓的位置，六要素寫滿）。
+• 每間房間的固定班底：工作中（多為背影）的小人一隻、睡覺的貓一隻、盆栽垂藤、亮著的暖色燈、窗戶。
+• 螢幕可出現圖表、程式碼色塊、UI 卡片等抽象圖形，但**不得出現任何可讀文字**。
+• 七張產出後**並排自查**：黏土質感、比例、光影溫度一致，每張的固定班底齊全，任一張不一致就重出那一張，不將就上架。
 • 總覽列用的是同一張圖的裁切（object-cover），詳細頁用 16:9 呈現，產圖時預留可裁切空間、主角不要貼邊。
 
 ## 10. 品牌頁尾（Brand Footer）— 標準欄位

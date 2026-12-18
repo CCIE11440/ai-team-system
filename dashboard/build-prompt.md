@@ -6,9 +6,10 @@
 
 你是一位全端建置者。請為我建立一面「AI 用量儀表板」：追蹤七位 AI 成員的訂閱用量水位，一人一列，幫我一眼看出誰還能接工作、誰該休息。
 
-隨附三份文件，以它們為準，不要自行發明規格：
+隨附四份文件，以它們為準，不要自行發明規格：
 
 • `dashboard-spec.md`：完整規格（版面、欄位、顏色門檻、排序、狀態標籤邏輯、分享圖、詳細頁、手動編輯、小工具、查核行為、資料模型、品牌頁尾）。
+• `member-figures.md`：成員小人圖的完整生圖規格（日式微型黏土場景的共通 style descriptor、七位成員逐張 Scene prompt、驗收方式）。
 • `quota-format.md`：儀表板的資料來源格式——每位成員在共享筆記空間裡的一本四行 quota 筆記。
 • `sample-data.json`：七家範例資料（示範值），先用它把畫面與邏輯跑通，再接真實名單。
 
@@ -41,23 +42,9 @@
 
 ## 成員圖（生圖規格）
 
-七位成員的角色圖共用同一組 style descriptor，只換角色本體與背景色。生圖時原文照用，不要改寫成形容詞：
+七位成員的圖是「**日式微型黏土場景（diorama）**」：每位成員一間小小的工作室房間，黏土小人在裡面做他的招牌工作。**完整規格見隨附的 `member-figures.md`**（共通 Base style＋Negative 原文、七位成員逐張 Scene prompt、驗收清單），照該文件生圖，不要自行改寫成形容詞或換成單人角色圖。
 
-Style prompt：
-
-```text
-3D clay render, claymation style, soft matte texture, rounded chibi proportions, pastel color palette, soft studio lighting, gentle soft shadows, clean solid-color background, centered composition, Pixar-like character design, high detail, smooth surfaces
-```
-
-Negative prompt：
-
-```text
-no photorealistic, no flat vector, no harsh shadows, no cluttered background, no text
-```
-
-• 每位成員只改：角色本體（造型／配件／代表物）與背景色（用該成員品牌色的粉彩版）。
-• 圖上不得有任何文字；構圖置中、主角不貼邊，預留 object-cover 裁切空間。
-• 七張全部產出後並排自查：光影、質感（soft matte）、比例（rounded chibi）三項一致才採用；不一致的那張重出。
+重點：七張共用同一組 Base style descriptor，每位成員換自己的 Scene prompt 與主色盤；每間房間都要有工作中的小人（多為背影）、睡貓、植物、亮著的暖色燈與窗戶；螢幕只放抽象圖形、**不得出現可讀文字**；七張並排自查質感、比例、光影一致才採用，不一致的那張重出。
 
 ## 品牌頁尾（不可省略）
 
