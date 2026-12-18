@@ -1,6 +1,6 @@
 # 建置任務書：AI 用量儀表板（整段複製，貼給負責建置的 AI）
 
-> 使用方式：把下面分隔線之間的全文，連同本部署包的 `dashboard-spec.md`、`member-figures.md`、`quota-format.md`、`sample-data.json` 一起交給你的 AI。它照任務書做完，你就有一面同款儀表板。開工前先請你的 AI 照 `member-figures.md` 第 5 節的對應表，把你家成員對應到 AI1–AI7 的模板位置，再開始建置。
+> 使用方式：把下面分隔線之間的全文，連同本部署包的 `dashboard-spec.md`、`member-figures.md`、`mapping-and-data-setup.md`、`quota-format.md`、`sample-data.json` 一起交給你的 AI。它照任務書做完，你就有一面同款儀表板。開工前先請你的 AI 照 `mapping-and-data-setup.md` 做完兩件事：把你家成員對應到 AI1–AI7 的模板位置（Part A）、把 quota 筆記的資料層建起來（Part B），再開始建置。
 
 ---
 

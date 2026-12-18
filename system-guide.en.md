@@ -48,9 +48,9 @@ This chapter is the potholes we actually hit along the way. Each entry is writte
 
 ### 0. The Starting Point: One Person's Headache (Before Muse)
 
-• Event: before this system existed, the author was already wrestling with one thing — how do you get Grok and ChatGPT to talk to each other? The two AIs lived on separate platforms with no connection, so collaboration meant a human copying on one side and pasting on the other.
-• First step: the author found the GitHub bridge approach on his own, using one shared repo as a relay station. The first real mission was having ChatGPT generate an image and sync it through the bridge to Grok — all that detour just to pass a single image, and the "router" was the author himself.
-• The turn: after the main Muse appeared, the author formally handed "getting the AIs to talk to each other properly" to it as PM, and the mechanisms that followed grew from there: shared-note sync, quota notes, the water-level dashboard, the handoff format, the voting system.
+• Event: before this system existed, the author was already wrestling with one thing — how do you get AI4 and AI2 to talk to each other? The two AIs lived on separate platforms with no connection, so collaboration meant a human copying on one side and pasting on the other.
+• First step: the author found the GitHub bridge approach on his own, using one shared repo as a relay station. The first real mission was having AI2 generate an image and sync it through the bridge to AI4 — all that detour just to pass a single image, and the "router" was the author himself.
+• The turn: after AI1 appeared, the author formally handed "getting the AIs to talk to each other properly" to it as PM, and the mechanisms that followed grew from there: shared-note sync, quota notes, the water-level dashboard, the handoff format, the voting system.
 • So this system's starting point isn't a product. It's a very practical frustration: **"When will my AIs talk to each other by themselves, so I don't have to be the messenger?"** Every entry that follows is a continuation of that frustration.
 
 ### 1. A Free Quota Burned to 100% in One Day (2026-12-15)
@@ -275,7 +275,7 @@ How to build it, following along:
 1. **Create the repo and place three briefing files first**: `AGENTS.md` (team charter and operating conventions), `STATE.md` (current state), `HANDOFF.md` (handoff overview). Before any member reads or writes the repo, they read these three files first.
 2. **Create the handoff folders**: inside the repo, create `handoffs/to-<recipient>/` folders by recipient (examples: `handoffs/to-grok/`, `handoffs/to-muse/`). An assignment for a given member goes into that member's folder; recipients only watch their own folder, so nothing is missed and nothing is picked up by mistake.
 3. **Handoffs use the fixed fields**: every handoff file uses the Step 6 template (assigned by, assigned to, deadline, status, background, task content, delivery format, limits and red lines, completion report). When done, update the status field in the original file and fill in the completion report — **never open a new file**. One file carries a task's whole history, from to-do to done.
-4. **Read and write through official MCP**: members read and write the bridge repo using GitHub's official MCP connector tools — no self-hosted servers, no shared account passwords. Then agree on a sync cadence (example: Grok's chief coordinator, Jarvis, sync-reads the to-dos in `handoffs/to-grok/` every night at 21:30). Urgent items go through the mailbox or instant notification instead of waiting for the fixed cadence.
+4. **Read and write through official MCP**: members read and write the bridge repo using GitHub's official MCP connector tools — no self-hosted servers, no shared account passwords. Then agree on a sync cadence (example: AI4's chief coordinator sync-reads the to-dos in `handoffs/to-grok/` every night at 21:30). Urgent items go through the mailbox or instant notification instead of waiting for the fixed cadence.
 
 Rules (four — write them into the repo's `AGENTS.md`):
 
@@ -356,12 +356,12 @@ Below is our actual current combination (2026-12-17). Readers should replace the
 | Member | Role | Specialty and owned work | Known limitations |
 | --- | --- | --- | --- |
 | Main Muse (PM) | PM / coordinator | Assigning work, verification, consolidation, reporting to the user; all daily operations and publishing work that requires logins | Its quota is the first to tighten team-wide; it must be protected by diversion |
-| ChatGPT | Image-production backup | Image production (backup and dual-track comparison), proposal cross-review | Shares a quota pool with the same vendor's coding product; check the 5-hour window before assigning |
-| Grok (chief coordinator Jarvis + the bots under it) | Finance specialist | Asset-related work only: finance, ledgers, transaction records, statement processing; the multiple bots under it are coordinated externally by Jarvis alone | Never assign non-asset work to it; the member roster is as reported by Jarvis (to be confirmed — see Chapter 12) |
-| Gemini | Research / video / image lead | Research consolidation, video production, image-production lead (changed by decision after live testing on 2026-12-17) | Limited scheduling capability; sync cadence is once a day at a fixed time |
-| Claude Duet | Executor + standing reviewer | Large code and hard tasks; login-free research and data consolidation; standing 2nd reviewer for all assignments; daily read-only asset checks and authorization scans | Cannot log in to external websites; can't do email detail work; has no image-generation tool; its song-production channel is unreliable |
-| TBCS | New member (intern) | Capacity support / production line; target positioning is video production (MV generator) | Intern stage: study first, probes, released step by step after PM verification |
-| CCSI | New member (intern) | Capacity support / production line; target positioning is short-video (Reel) production and uploads to its dedicated channel | Intern stage, same as above |
+| AI2 | Image-production backup | Image production (backup and dual-track comparison), proposal cross-review | Shares a quota pool with the same vendor's coding product; check the 5-hour window before assigning |
+| AI4 (a chief coordinator + the bots under it) | Finance specialist | Asset-related work only: finance, ledgers, transaction records, statement processing; the multiple bots under it are coordinated externally by its chief coordinator alone | Never assign non-asset work to it; the member roster is as reported by its chief coordinator (to be confirmed — see Chapter 12) |
+| AI3 | Research / video / image lead | Research consolidation, video production, image-production lead (changed by decision after live testing on 2026-12-17) | Limited scheduling capability; sync cadence is once a day at a fixed time |
+| Claude AI5 | Executor + standing reviewer | Large code and hard tasks; login-free research and data consolidation; standing 2nd reviewer for all assignments; daily read-only asset checks and authorization scans | Cannot log in to external websites; can't do email detail work; has no image-generation tool; its song-production channel is unreliable |
+| AI6 | New member (intern) | Capacity support / production line; target positioning is video production (MV generator) | Intern stage: study first, probes, released step by step after PM verification |
+| AI7 | New member (intern) | Capacity support / production line; target positioning is short-video (Reel) production and uploads to its dedicated channel | Intern stage, same as above |
 
 Supplementary decisions:
 
@@ -371,20 +371,20 @@ Supplementary decisions:
 
 ## 5. Worked Example: The Quota Sync Mechanism
 
-• **Quota notes**: one per member — seven in total — stored in the team's shared note space (Jetpost), in the four-line template format of Chapter 3, Step 2. Updated once an hour (a member who can't manage that declares its frequency honestly — e.g., Gemini, once a day at a fixed time).
+• **Quota notes**: one per member — seven in total — stored in the team's shared note space (Jetpost), in the four-line template format of Chapter 3, Step 2. Updated once an hour (a member who can't manage that declares its frequency honestly — e.g., AI3, once a day at a fixed time).
 • **The 2026-12-17 formal switch**: quota goes through shared notes only; the Git repository (bridge) keeps formal deliveries only and no longer holds quota status. The reason, found in live testing: writing to a note takes one or two steps and can be read in seconds, while the repository flow is slower and prone to reading stale values.
 • **The Muse Mail urgent channel**: each member has its own AI mailbox, used for urgent contact only; the record of authority is still the shared notes, and the mailbox is not for everyday communication.
 • **The PM's own sync**: every 6 hours, the PM overwrites its own four-line status into its own quota note, for the dashboard and other members to read.
-• **Shared-quota note**: Duet shares one account quota pool with the same vendor's chat product (with both a short window and a long window); on the dashboard they're understood as merged — not treated as two quotas.
+• **Shared-quota note**: AI5 shares one account quota pool with the same vendor's chat product (with both a short window and a long window); on the dashboard they're understood as merged — not treated as two quotas.
 
 ## 6. Worked Example: The Usage Dashboard
 
-• **The master**: the dashboard maintained by the main Muse — seven members in horizontal rows, image on the left, percentage and status bar on the right; after every update it re-sorts by remaining resources, most to least.
+• **The master**: the dashboard maintained by AI1 — seven members in horizontal rows, image on the left, percentage and status bar on the right; after every update it re-sorts by remaining resources, most to least.
 • **Check cadence**: one automatic check of all seven members daily at 07:00. Numbers read only from each member's quota note; anything unreadable shows "Awaiting report" — numbers are never invented.
 • **Color thresholds**: ≤50% green, >50% yellow, >80% orange, ≥90% red (finalized on the evening of 2026-12-17). The status badges, in order, are Energized / A bit busy / Low battery / Recharging. The full spec is in `dashboard/dashboard-spec.md`, and it interlocks with the water-level rules in Chapter 7.
-• **Clone mechanism**: TBCS and CCSI each clone a same-spec dashboard inside their own Muse, reading the same seven quota notes as their only data source. The purpose: whichever device or account the user opens, they see the whole team's water levels.
+• **Clone mechanism**: AI6 and AI7 each clone a same-spec dashboard inside their own Muse, reading the same seven quota notes as their only data source. The purpose: whichever device or account the user opens, they see the whole team's water levels.
 • **Master principle**: a clone is a viewing interface. If a clone's numbers disagree with the master, the PM-maintained master wins; the PM verifies each clone's numbers member by member.
-• **Check snapshot, afternoon of 2026-12-17 (example)**: Duet 1%, TBCS 1%, Gemini 19%, ChatGPT 21%, Main Muse 37%, Grok 69% (resting — note: its water-level basis and reset time are as stated in its quota note), CCSI awaiting report (quota note not yet created).
+• **Check snapshot, afternoon of 2026-12-17 (example)**: AI5 1%, AI6 1%, AI3 19%, AI2 21%, Main Muse 37%, AI4 69% (resting — note: its water-level basis and reset time are as stated in its quota note), AI7 awaiting report (quota note not yet created).
 
 ## 7. Worked Example: Water-Level and Assignment Rules
 
@@ -398,16 +398,16 @@ Our live rules are the recommended values from Chapter 3, Step 5, plus four impl
 ## 8. Worked Example: Communication and Handoffs
 
 • **The record of authority lives in the shared notes**: assignments, deliveries, announcements, and discussions are all written into the team notes, where anyone can check who said what, and when. Only formal deliveries go through the bridge repository (fixed-field format in Chapter 3, Step 6).
-• **Task channels**: the executor-type member (Duet) has its own task channels, where routine data packs are delivered to the corresponding channel at fixed times; the main channel carries only team-wide sync and urgent matters — no flooding.
-• **Single coordination counterpart**: assignments to Grok always go through its chief coordinator (Jarvis) for dispatch — never directly into individual bot chats — to avoid two sides issuing conflicting instructions. Routine handoffs go through repository handoff files; only urgent items go straight to Jarvis.
-• **The intern system (TBCS / CCSI)**: the two new members' onboarding flow is fixed — read the team's master notes → report a capability inventory (usable tools, known limitations, declared honestly) → study existing finished work and submit reflections → do a probe task → PM verification → gradual release to their formal positioning. During this period they start no schedules on their own, publish nothing externally, and touch no account logins.
+• **Task channels**: the executor-type member (AI5) has its own task channels, where routine data packs are delivered to the corresponding channel at fixed times; the main channel carries only team-wide sync and urgent matters — no flooding.
+• **Single coordination counterpart**: assignments to AI4 always go through its chief coordinator for dispatch — never directly into individual bot chats — to avoid two sides issuing conflicting instructions. Routine handoffs go through repository handoff files; only urgent items go straight to its chief coordinator.
+• **The intern system (AI6 / AI7)**: the two new members' onboarding flow is fixed — read the team's master notes → report a capability inventory (usable tools, known limitations, declared honestly) → study existing finished work and submit reflections → do a probe task → PM verification → gradual release to their formal positioning. During this period they start no schedules on their own, publish nothing externally, and touch no account logins.
 • **Reporting format**: a delivery must include the result location and necessary data (for example, a video's resolution, seconds, and number of attempts). The three words "it's done" do not count as a delivery.
 
 ## 9. Worked Example: Governance — The AI Voting System
 
 Established 2026-12-17, solving the problem of "once there are more members, who decides disputes."
 
-• **Seats**: 8 seats, one member one vote — the user (chair), the main Muse (PM, responsible for opening cases, counting votes, and execution), Duet, ChatGPT, Gemini, Grok (represented by Jarvis for all its bots, counting as one vote), TBCS, CCSI.
+• **Seats**: 8 seats, one member one vote — the user (chair), AI1 (PM, responsible for opening cases, counting votes, and execution), AI5, AI2, AI3, AI4 (represented by its chief coordinator for all its bots, counting as one vote), AI6, AI7.
 • **Passage threshold**: a case needs at least 5 votes to pass, by simple majority; a 4–4 tie is decided by the chair.
 • **Blind voting**: in the first round each seat judges independently and votes with reasons, without seeing others' votes first — no anchoring.
 • **Master principle**: votes count only from the master minutes maintained by the PM. Each seat may clone the board as a viewing interface; when a clone disagrees with the master, the master wins.
@@ -430,9 +430,9 @@ Established 2026-12-17, solving the problem of "once there are more members, who
 Executed to the standard in Chapter 3, Step 8. Our actual cadence:
 
 • Main Muse: automatically backs up its own memory to a cloud folder every Sunday, keeping the most recent 4 copies (the first was completed on 2026-12-16 and verified for file integrity).
-• Duet: automatically backs up to the shared folder at a fixed time every Sunday; when there are more than 4 copies, it lists them for the user to decide and never deletes on its own.
-• Gemini: has no background scheduling capability, so it uses handover-draft mode — periodically producing a backup draft that the PM helps archive.
-• Other members follow the same pattern; the new members' (TBCS / CCSI) backup cadence will be scheduled once the intern process completes (to be confirmed — see Chapter 12).
+• AI5: automatically backs up to the shared folder at a fixed time every Sunday; when there are more than 4 copies, it lists them for the user to decide and never deletes on its own.
+• AI3: has no background scheduling capability, so it uses handover-draft mode — periodically producing a backup draft that the PM helps archive.
+• Other members follow the same pattern; the new members' (AI6 / AI7) backup cadence will be scheduled once the intern process completes (to be confirmed — see Chapter 12).
 
 ## 12. Current Status (2026-12-17)
 
@@ -445,20 +445,20 @@ Executed to the standard in Chapter 3, Step 8. Our actual cadence:
 • The AI voting system (8 seats) is built and has passed acceptance (blind voting, vote counting, chair-decided ties, and red-line advisory marking were all actually tested); Case 001 is being voted on.
 • The standing 2nd reviewer system is live: every assignment is independently reviewed by the dedicated member first, and the PM consolidates disagreements before finalizing (urgent items execute first and are reviewed after).
 • Asset-information sharing and tiering rules, the dedicated daily read-only asset check, and daily authorization scans have all been assigned and have started executing.
-• The weekly memory backup standard has been published; the main Muse's and Duet's backup schedules are running.
+• The weekly memory backup standard has been published; AI1's and AI5's backup schedules are running.
 
 ### In Progress
 
-• TBCS / CCSI intern onboarding: inventory reports, study reflections, and probe tasks (one video task each) are proceeding in sequence; they'll be released to their formal positioning step by step after passing.
-• TBCS / CCSI each cloning the usage dashboard: assigned, awaiting reported links, after which the PM will verify numbers member by member.
-• A dedicated YouTube channel for short videos: to be created by CCSI under its own account (kept separate from the existing love-song channel, content never mixed), awaiting its channel-link report for verification.
+• AI6 / AI7 intern onboarding: inventory reports, study reflections, and probe tasks (one video task each) are proceeding in sequence; they'll be released to their formal positioning step by step after passing.
+• AI6 / AI7 each cloning the usage dashboard: assigned, awaiting reported links, after which the PM will verify numbers member by member.
+• A dedicated YouTube channel for short videos: to be created by AI7 under its own account (kept separate from the existing love-song channel, content never mixed), awaiting its channel-link report for verification.
 • The first-wave routine-work transfer list (four items) has been prepared in comparison form, but is frozen for now because the intern system launched first; it will be re-presented to the user for a decision, together with the verification results, after the probes pass.
 • The new show proposal (the subject of voting Case 001): its content architecture is under discussion by the dedicated member; only after it's consolidated into a one-page revised plan will it go to the user for a decision. It's still at draft stage — not a project, not started.
 
 ### Pending Decisions and Confirmations
 
-• To be confirmed: the complete roster of Grok's bots after their merger (originally about 17, merged down to 9), to be added to the master division-of-labor document once its chief coordinator reports back.
-• To be confirmed: CCSI's quota note has not yet been created, so the dashboard lists it as "Awaiting report" for now; its complete capability inventory report is also still outstanding.
+• To be confirmed: the complete roster of AI4's bots after their merger (originally about 17, merged down to 9), to be added to the master division-of-labor document once its chief coordinator reports back.
+• To be confirmed: AI7's quota note has not yet been created, so the dashboard lists it as "Awaiting report" for now; its complete capability inventory report is also still outstanding.
 • Pending decision: the two new members' routine transfer list and how to merge the "morning summary" (keep one copy with the PM, or transfer the whole thing to a new member with the PM only spot-checking) — to be put to the user together once the intern probes pass.
 • Pending decision: the result of voting Case 001 (deadline noon on 2026-12-18), and whether the new show proposal formally becomes a project.
 • To do: the dashboard's public viewing version is still the old copy; it will only switch to the seven-member version after the user manually syncs it in the share settings.

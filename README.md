@@ -66,7 +66,9 @@
 
 請讀這個 repo 的 system-guide.md 和 dashboard 資料夾，照裡面的步驟，幫我建立我自己的跨 AI 團隊系統。先讀完，跟我確認你的理解，還有我的前置條件缺什麼，再一步一步做；每完成一步跟我回報，不要一次全部做完才告訴我。
 
-為什麼這樣就可以：這包裡的文件本來就是寫給「人看懂、AI 照做」的。規格、模板、驗收清單都是固定格式，你的 Muse 讀完就知道要建什麼、怎麼驗收。你全程只需要做兩件事：下指令、看結果。
+為什麼這樣就可以：這包裡的文件本來就是寫給「人看懂、AI 照做」的。規格、模板、驗收清單都是固定格式，AI 讀完就知道要建什麼、怎麼驗收。**你全程只需要複製貼上兩種東西**：第一句開場指令貼給你的 PM AI；之後它會產出「成員指令」，你逐位貼給其他 AI 就好。剩下的——對應成員、建資料層、建溝通層、建儀表板、寫額度筆記——**每位 AI 照著文件自己做**，你只負責看回報、最後驗收。
+
+> v2 說明：本版全面改用 AI1–AI7 通用編號稱呼成員，不含原團隊的內部資訊；每位部署者的 AI 照 `dashboard/mapping-and-data-setup.md` 把自家成員對應進來即可。
 
 沒有 Muse 也沒關係，往下看手動路徑，自己照步驟做也完全可以。
 
@@ -147,7 +149,8 @@
 | `system-guide.md` | 系統完整文件：學習歷程（踩過的坑）、Clone 八步驟與模板、範例實作 | 人先看，你的 AI 也要讀 |
 | `dashboard/README.md` | 儀表板部署包總覽：前置條件、部署三步驟、驗收清單 | 人和 AI 都看 |
 | `dashboard/dashboard-spec.md` | 儀表板完整規格：版面、欄位、顏色門檻、徽章邏輯、排序、查核行為 | 給 AI 建置用 |
-| `dashboard/member-figures.md` | 成員小人圖完整生圖規格：日式微型黏土場景的共通 style descriptor＋七位成員逐張 Scene prompt，產出跟原版一模一樣的可愛小人圖 | 給 AI 生圖用 |
+| `dashboard/member-figures.md` | 成員小人圖完整生圖規格：日式微型黏土場景的共通 style descriptor＋AI1–AI7 逐張 Scene prompt，產出跟原版一模一樣的可愛小人圖 | 給 AI 生圖用 |
+| `dashboard/mapping-and-data-setup.md` | 在地化對應與資料層／溝通層建置指南：你的 AI 怎麼把自家成員對應到 AI1–AI7、quota 筆記載體怎麼從零建（含 Jetpost 建置步驟、免 Jetpost 替代方案、給每位成員 AI 的指令範本） | 給 AI 建置用 |
 | `dashboard/quota-format.md` | 額度筆記四行格式模板與解析規則（儀表板的唯一資料來源格式） | 給 AI 用 |
 | `dashboard/build-prompt.md` | 可整段複製貼給你的 AI 的儀表板建置任務書，含驗收標準 | 給 AI 用 |
 | `dashboard/sample-data.json` | 儀表板範例資料（全部是 DEMO 示範值） | 給 AI 對照欄位用 |
@@ -157,7 +160,7 @@
 | `system-guide.en.md` | `system-guide.md` 的英文版 | 人先看，你的 AI 也要讀 |
 | `dashboard/README.en.md` | `dashboard/README.md` 的英文版 | 人和 AI 都看 |
 
-註：`dashboard/` 的規格文件（`dashboard-spec.md`、`member-figures.md`、`quota-format.md`、`build-prompt.md`、`sample-data.json`）以中文版為準，不另出英文版；這些檔案本來就是寫給 AI 建置用的，AI 可直接讀取中文版。
+註：`dashboard/` 的規格文件（`dashboard-spec.md`、`member-figures.md`、`mapping-and-data-setup.md`、`quota-format.md`、`build-prompt.md`、`sample-data.json`）以中文版為準，不另出英文版；這些檔案本來就是寫給 AI 建置用的，AI 可直接讀取中文版。
 
 ---
 

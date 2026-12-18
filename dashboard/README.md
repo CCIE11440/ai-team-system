@@ -1,5 +1,3 @@
-繁體中文 | [English](README.en.md)
-
 # AI 用量儀表板 — 部署包
 
 這是一套可以照著重建的「多 AI 用量儀表板」規格包。
@@ -10,13 +8,12 @@
 | 檔案 | 用途 |
 | --- | --- |
 | `README.md` | 本文件：部署總覽、前置條件、部署三步驟、驗收清單 |
-| `README.en.md` | 本文件的英文版 |
 | `dashboard-spec.md` | 儀表板完整規格：版面、欄位、顏色門檻、排序、狀態標籤邏輯、分享圖、詳細頁、手動編輯、小工具、後端行為 |
 | `quota-format.md` | quota 筆記四行格式模板與更新／解析規則（儀表板的唯一資料來源格式） |
-| `build-prompt.md` | 可整段複製貼給「對方的 Muse」的建置任務書，含驗收標準 |
+| `build-prompt.md` | 可整段複製貼給「對方的 AI」的建置任務書，含驗收標準 |
+| `member-figures.md` | 成員小人圖完整生圖規格：日式微型黏土場景的共通風格＋AI1–AI7 逐張場景描述＋對應表 |
+| `mapping-and-data-setup.md` | 在地化對應與資料層建置指南：你的 AI 怎麼把自家成員對應到 AI1–AI7、quota 筆記的載體怎麼從零建起來（含 Jetpost 作法與免 Jetpost 替代方案） |
 | `sample-data.json` | 七家範例資料（示範值），給建置者對照欄位與狀態用 |
-
-註：本資料夾的規格文件（`dashboard-spec.md`、`quota-format.md`、`build-prompt.md`、`sample-data.json`）以中文版為準，不另出英文版，AI 可直接讀取中文版。
 
 ## 設計概念（一分鐘版）
 
@@ -38,11 +35,11 @@
 
 ### Step 1：先建立 quota 筆記
 
-在共享筆記空間裡，為每位成員各開一本筆記，命名 `quota-<成員代號>`，請每位成員照 `quota-format.md` 的四行模板寫入第一份狀態。這一步先做，因為儀表板沒有資料來源就只是一張空表。
+先照 `mapping-and-data-setup.md` 做兩件事：把你家成員對應到 AI1–AI7 模板位置，並把資料層建起來——在共享筆記空間裡為每位成員各開一本筆記，命名 `quota-<成員代號>`，請每位成員照 `quota-format.md` 的四行模板寫入第一份狀態（還沒有共享筆記空間的人，指南裡有 Jetpost 建置步驟與免 Jetpost 的替代載體）。這一步先做，因為儀表板沒有資料來源就只是一張空表。
 
 ### Step 2：把建置任務書貼給你的 Muse
 
-打開 `build-prompt.md`，整段複製，貼給負責建置的 Muse（連同 `dashboard-spec.md` 與 `sample-data.json` 一起給它參照）。它會照規格建出儀表板本體、資料欄位與查核行為，並用範例資料先跑一輪自體驗收。
+打開 `build-prompt.md`，整段複製，貼給負責建置的 AI（連同 `dashboard-spec.md`、`member-figures.md`、`mapping-and-data-setup.md` 與 `sample-data.json` 一起給它參照）。它會照規格建出儀表板本體、資料欄位與查核行為，並用範例資料先跑一輪自體驗收。
 
 ### Step 3：接上真實資料並排定每日查核
 
